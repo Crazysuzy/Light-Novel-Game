@@ -1,0 +1,21 @@
+{
+  "name": "anime-visual-novel",
+  "version": "1.0.0",
+  "description": "A visual novel project with interactive storytelling and character interactions.",
+  "main": "public/script.js",
+  "scripts": {
+    "start": "live-server public",
+    "build": "echo 'Build step can be added here.'"
+  },
+  "dependencies": {
+    "live-server": "^1.2.1"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "visual-novel",
+    "interactive",
+    "storytelling"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

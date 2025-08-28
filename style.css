@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Background fills the screen */
+#background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Character positioning */
+.character {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 70%;
+}
+
+/* Dialogue box styling */
+#dialogue-box {
+    z-index: 10;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(0); /* remove +50px offset */
+    width: 90%;
+    max-width: 800px;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.5));
+    border-radius: 20px;
+    padding: 25px;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+    font-family: 'Segoe UI', sans-serif;
+    opacity: 1; /* make visible immediately */
+    transition: all 0.5s ease;
+}
+
+
+
+#dialogue-box.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Character name styling */
+#character-name {
+    font-weight: bold;
+    margin-bottom: 12px;
+    font-size: 1.3em;
+    color: #ffd700;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+#character-name.show {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Dialogue text */
+#dialogue-text {
+    font-size: 1.05em;
+    line-height: 1.5em;
+}
+
+/* Next button */
+#next-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    background: #ffd700;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+#next-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+/* Fade-in animation for other elements if needed */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+

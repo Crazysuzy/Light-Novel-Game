@@ -1,0 +1,119 @@
+/* Grim Quiz Styling */
+.quiz-modal {
+  background: rgba(0, 0, 0, 0.95);
+  border: 2px solid crimson;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  color: #eee;
+  font-family: "Cinzel", serif;
+  text-align: center;
+  width: 500px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.quiz-modal h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: crimson;
+  text-shadow: 0 0 12px black;
+  letter-spacing: 2px;
+}
+
+.quiz-char {
+  font-size: 60px;
+  margin: 20px 0;
+  color: #fff;
+  text-shadow: 0 0 15px crimson;
+}
+
+.quiz-opts button {
+  background: #111;
+  border: 2px solid crimson;
+  padding: 12px 18px;
+  margin: 8px;
+  border-radius: 6px;
+  color: #eee;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quiz-opts button:hover {
+  background: crimson;
+  color: #fff;
+  box-shadow: 0 0 15px crimson;
+  transform: scale(1.05);
+}
+
+.quiz-timer {
+  font-size: 18px;
+  margin: 10px 0;
+  color: orange;
+  text-shadow: 0 0 10px black;
+}
+
+.quiz-status {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* Restart button — dark, elegant, high-contrast vibe */
+#full-death-screen button,
+button.restart-btn {
+  background: linear-gradient(135deg, #121216 0%, #2a0b12 100%);
+  color: #fff;
+  border: 1px solid rgba(255, 80, 90, 0.12);
+  padding: 14px 24px;
+  font-size: 18px;
+  border-radius: 12px;
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.6),
+    0 2px 18px rgba(203,12,35,0.10) inset,
+    0 0 18px rgba(255,40,60,0.06);
+  cursor: pointer;
+  transition: transform .14s ease, box-shadow .14s ease, filter .14s ease;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-family: "Cinzel", serif;
+}
+
+/* small icon before text */
+#full-death-screen button::before,
+button.restart-btn::before {
+  content: "⟲";
+  display: inline-block;
+  margin-right: 10px;
+  color: #ff8a90;
+  font-size: 16px;
+  transform: translateY(-1px);
+}
+
+/* hover / focus / active */
+#full-death-screen button:hover,
+button.restart-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.65),
+    0 6px 30px rgba(203,12,35,0.18) inset,
+    0 0 32px rgba(255,40,60,0.12);
+  filter: brightness(1.06);
+}
+
+#full-death-screen button:active,
+button.restart-btn:active {
+  transform: translateY(-1px) scale(0.99);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.6);
+}
+
+#full-death-screen button:focus,
+button.restart-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 6px rgba(255,40,60,0.08);
+}
