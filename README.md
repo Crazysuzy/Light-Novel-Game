@@ -3,6 +3,8 @@
 An interactive browser-based game where players face off against the **7 Deadly Sins** as bosses.  
 Each battle combines **combat mechanics with quiz challenges**, testing knowledge, reflexes, and strategy.  
 
+Disclaimer: This project works without any glitches when hosted locally, through github pages makes it glitch a lot. please download and excute to see everything without bugs and glitches
+
 ---
 
 ## 🌍 English Version
@@ -67,4 +69,5 @@ index.html をブラウザで開く。
 効果音やアニメーションを強化。
 
 マルチプレイ・協力プレイ機能。
+
 
